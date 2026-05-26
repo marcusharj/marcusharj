@@ -18,11 +18,6 @@ document the parts that benefit from being open:
 - [anteroom-corpus-schema](https://github.com/marcusharj/anteroom-corpus-schema) — the data model and architectural discipline behind the corpus
 - [anteroom-reviewer-handbook](https://github.com/marcusharj/anteroom-reviewer-handbook) — how the corpus is reviewed, attributed, and kept current
 
-## Earlier
-
-**Houston.AI** (2017) — early team. Chat-based AI for legal services,
-years before the current wave of legal AI products.
-
 ## Become an Anteroom reviewer
 
 The Anteroom corpus is hand-curated. Every provision carries a reviewer
